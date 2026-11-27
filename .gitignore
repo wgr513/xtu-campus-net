@@ -1,0 +1,47 @@
+# ---- 个人配置（含账号密码，绝对不能提交）----
+config.json
+config.local.json
+*.local.json
+
+# ---- 运行期状态文件 ----
+state.json
+state.json.tmp
+daemon.pid
+logs/
+*.log
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+
+# ---- 开发调试产物 ----
+_shot.py
+shot_*.png
+gui_shot.png
+gui_shot.bmp
+*.bmp
+_probe_*.py
+_probe_*.html
+_probe_*.js
+_chunks/
+_cdp.py
+probe*.py
+_*.tmp
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

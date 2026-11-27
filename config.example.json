@@ -1,0 +1,12 @@
+{
+  "account": "",
+  "password": "",
+  "ssid": "XTU-STUDENT",
+  "portal": "https://zz.xtu.edu.cn",
+  "check_interval": 60,
+  "keepalive_interval": 240,
+  "fail_threshold": 2,
+  "http_timeout": 8,
+  "retry_backoff": 45,
+  "browser_fallback_after": 2
+}
