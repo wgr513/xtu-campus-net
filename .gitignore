@@ -26,6 +26,9 @@ ENV/
 
 # ---- 开发调试产物 ----
 _shot.py
+_*.py
+_gh_device.json
+_gh_token.txt
 shot_*.png
 gui_shot.png
 gui_shot.bmp
